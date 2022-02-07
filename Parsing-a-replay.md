@@ -46,7 +46,7 @@ Examples:
 
 Format:
 
-`1 byte: character` Should be `s`. Can be `N` when the string is NULL.
+`1 byte: character` Should be `s`.
 
 `Variable: integer` (Ends with :) Denotes how many bytes the string has.
 
