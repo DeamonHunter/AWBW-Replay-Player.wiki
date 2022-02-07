@@ -95,3 +95,51 @@ Examples:
 `Variable: float` The float value.
 
 `End Character ;`
+
+***
+
+### Object `o`
+
+Denotes a Json Object.
+Examples:
+
+`o:8:{ ... }`
+
+Format:
+
+`1 byte: character` Should be `o`.
+
+`Variable: integer` (Ends with :) Denotes how many entries the string has.
+
+`1 byte: character` Should be `{`. Start of the Json Object.
+
+`Variable` A number of entries to be parsed. Entries are `s:"key";Value;` 
+
+`1 byte: character` Should be `}` . End of the Json Object.
+
+Note:
+- Does not end with `;`
+
+***
+
+### Array `a`
+
+Denotes a Json Array.
+Examples:
+
+`a:8:[ ... ]`
+
+Format:
+
+`1 byte: character` Should be `a`.
+
+`Variable: integer` (Ends with :) Denotes how many entries the array has.
+
+`1 byte: character` Should be `[`. Start of the Json Array.
+
+`Variable` A number of entries to be parsed. Entries are `i:index; Value;` 
+
+`1 byte: character` Should be `}` . End of the Json Object.
+
+Note:
+- Does not end with `;`
