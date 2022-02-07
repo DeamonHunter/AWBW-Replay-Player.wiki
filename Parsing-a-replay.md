@@ -36,7 +36,7 @@ Format:
 
 ***
 
-### String `s`, `N`
+### String `s`
 
 Denotes a string value.
 
