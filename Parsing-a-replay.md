@@ -59,4 +59,4 @@ Format:
 `End Character ;`
 
 Notes:
-- The string length is measured in bytes with UTF-8 encoding. This can lead to mismatches in length when encountering Unicode data.
+- The string length is measured in bytes with UTF-8 encoding. This can lead to mismatches in length when encountering Unicode characters if using a string to count.
