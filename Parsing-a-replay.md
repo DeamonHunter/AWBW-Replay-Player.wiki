@@ -5,7 +5,7 @@
  You can get a replay from most completed games by going to the game, then clicking on `Replay` then clicking on `download`. You should be given a ZIP file. (e.g. 123456.zip). Once you have a replay you want to open
 
 
-### 2. Extracting the ZIP.
+### 2. Extract the ZIP.
 You should be given two extension-less files. These files should be named `[GameID]` and `a[GameID]`
 
 
