@@ -14,10 +14,7 @@ Now you should have 2 UTF8 text files. Which can now be read.
 
 # Reading a file
 
-Types:
-The replay file 
-
-***
+## Types:
 
 ### NULL `N`
 
@@ -42,7 +39,8 @@ Denotes a string value.
 
 Examples:
 
-`s:16;"This is a string"`
+`s:16;"This is a string";`
+`s:0;"";`
 
 Format:
 
@@ -60,3 +58,40 @@ Format:
 
 Notes:
 - The string length is measured in bytes with UTF-8 encoding. This can lead to mismatches in length when encountering Unicode characters if using a string to count.
+
+Special cases:
+- Bool: Values will either be `s:"Y";` or `s:"N";`
+
+***
+
+### Integer `i`
+
+Examples:
+
+`i:0;`
+`i:-1000;`
+`i:123456;`
+
+`1 byte: character` Should be `i`.
+
+`Variable: integer` The integer value.
+
+`End Character ;`
+
+***
+
+### Floats `d`
+
+Examples:
+
+`d:0;`
+`d:-1000;`
+`d:123456;`
+`d:-1000.5;`
+`d:123456.789;`
+
+`1 byte: character` Should be `d`.
+
+`Variable: float` The float value.
+
+`End Character ;`
