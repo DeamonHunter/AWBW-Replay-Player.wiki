@@ -1,20 +1,37 @@
 # How to Open A Replay
 
-### 1. Get a replay!
+There are three known types of replay:
+- A ZIP file containing 2 extensionless files. (Current)
+- A single extensionless file. (Old)
+- A single file that ends in `.awbw` (Really Old)
 
- You can get a replay from most completed games by going to the game, then clicking on `Replay` then clicking on `download`. You should be given a ZIP file. (e.g. 123456.zip). Once you have a replay you want to open
+To open any of these replays into a readable format follow these steps:
 
+1. (Zip file only) Extract the ZIP file.
+2. Extract the file/s using GZIP. (Recommend using [7zip](https://www.7-zip.org/) or similar software to do this.)
 
-### 2. Extract the ZIP.
-You should be given two extension-less files. These files should be named `[GameID]` and `a[GameID]`
+The files should now be human readable when opened up in a text editor.
 
+***Note**: This page does not contain information for how to parse `.awbw` files, as those are XML instead of JSON.*
 
-### 3. Extract the two extension-less files using GZIP. 
-Now you should have 2 UTF8 text files. Which can now be read.
+## Format
 
-# Reading a file
+If you have just extracted a ZIP file, you should see 2 individual files. One titled `1234560` and another titled `a1234560`. The one that starts with an `a` will be referred to as the *Action* file, and the one without will be referred to as the *Turn* file.
 
-## Types:
+If you just started with a single extensionless file, then that is likely to just be a Turn File, and you will not have data for what happened on each individual turn.
+
+The files are structured in a specific way:
+
+- Every New Line represents a new turn.
+- Every line in a Turn File, will have `O:8:"awbwGame":` at the start.
+- Every line in a Action File, will start with the following `p:[PlayerID];d:[dayNum];a:a:3:{`
+
+The rest of the file can be parsed using the types below.
+
+For more information on the individual values of the Turn Data file, look at [this page]().
+For more information on the individual actions of the Action file, look at [this page]().
+
+## Types
 
 ### NULL `N`
 
