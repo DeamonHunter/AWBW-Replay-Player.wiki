@@ -4,7 +4,7 @@
   - PlayerID: The ID of the user for this particular game.
 - The Values are listed in Alphabetical order and won't reflect when you would receive them.
 - Rules for the game (i.e. Whether the game has Fog of War.) are repeated every Turn, but will not change.
-- Any section starting with `[Not Confirmed]` may not be entirely correct.
+- Any section starting with `[Not Confirmed]` is generally speculation and may not be entirely correct.
 
 # Base Values
 ### "active"
