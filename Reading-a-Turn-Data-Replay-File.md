@@ -355,7 +355,7 @@ If set to "Random", it will follow general random weather rules.
 Unknown, and probably unused? Was likely an older method of specifying the win condition.
 
 # Players
-See [Reading the Players Section of a Replay](Reading the Players Section of a Replay).
+See [Reading the Players Section of a Replay](Reading-the-Players-Section-of-a-Replay).
 
 # Units
 [Not Done Yet]
