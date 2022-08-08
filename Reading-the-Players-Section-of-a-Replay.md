@@ -7,6 +7,15 @@ This is a subsection of [Reading a Turn Data Replay File](Reading-a-Turn-Data-Re
 - The Values are listed in Alphabetical order and won't reflect when you would receive them.
 - Any section containing `[Not Confirmed]` is generally speculation and may not be entirely correct.
 
+# Reading Players
+
+When attempting to read the players section of a turn, you should expect the following:
+```
+a:[playerCount]{i:0;O:10:"awbwPlayer":[attributeCount]{... Contents of player 0 ...}i:1;O:10:"awbwPlayer":[attributeCount]{... Contents of player 1 ...} ... }
+```
+
+The information contained in one player object, does not reflect any other player.
+
 # Base Values
 ### "accept_draw"
 | Type: | Can Be Null: | Changes Per Turn |
